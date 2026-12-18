@@ -1,0 +1,6 @@
+{
+  "name": "Bike Race",
+  "description": "Native Android 2D physics motorcycle racing game with 100 missions across 5 worlds, 15 upgradeable bikes, and optional AI announcer and music studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

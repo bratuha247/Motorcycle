@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Bike Race</string>
+    <!-- Official Google AdMob Test App ID -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_garage">GARAGE</string>
+    <string name="action_shop">SHOP</string>
+    <string name="action_worlds">WORLDS</string>
+    <string name="action_achievements">ACHIEVEMENTS</string>
+    <string name="action_daily_rewards">DAILY REWARDS</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_ai_studio">AI AUDIO</string>
+    <string name="action_watch_revive">WATCH VIDEO &amp; REVIVE</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_home">HOME</string>
+    <string name="action_upgrade">UPGRADE</string>
+    <string name="action_buy">BUY</string>
+    <string name="action_select">SELECT</string>
+    <string name="action_selected">EQUIPPED</string>
+    <string name="label_brake">BRAKE</string>
+    <string name="label_accelerate">ACCELERATE</string>
+    <string name="label_lean_back">LEAN BACK</string>
+    <string name="label_lean_fwd">LEAN FWD</string>
+    <string name="label_game_over">CRASHED!</string>
+    <string name="label_victory">LEVEL COMPLETE!</string>
+    <string name="msg_ad_unavailable">No video ad available right now. You can restart immediately.</string>
+    <string name="msg_ai_requires_firebase">Cloud Gemini TTS &amp; music synthesis require Firebase AI Logic. Using local sample preview &amp; offline synth instead.</string>
+</resources>
